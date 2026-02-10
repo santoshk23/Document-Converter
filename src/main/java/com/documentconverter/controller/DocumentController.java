@@ -7,6 +7,7 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.util.Objects;
 
+import lombok.AllArgsConstructor;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -17,13 +18,10 @@ import org.springframework.web.multipart.MultipartFile;
 
 @RestController
 @RequestMapping("/api/convert")
+@AllArgsConstructor
 public class DocumentController {
 
     private final DocumentConversionFacade facade;
-
-    public DocumentController(DocumentConversionFacade facade) {
-        this.facade = facade;
-    }
 
     @PostMapping("/word-to-pdf")
     public ResponseEntity<byte[]> convert(@RequestParam MultipartFile file)
