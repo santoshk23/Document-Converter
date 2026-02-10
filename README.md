@@ -63,11 +63,9 @@ com.document.converter
  │    └── factory
  │         └── ConverterFactory.java
  ├── strategy
- │    ├── DocumentConverter.java
- │    ├── AbstractLibreOfficeConverter.java
- │    └── WordToPdfLibreOfficeConverter.java
- └── exception
-      └── ConversionException.java
+     ├── DocumentConverter.java
+     ├── AbstractLibreOfficeConverter.java
+     └── WordToPdfLibreOfficeConverter.java
 ```
 
 ---
