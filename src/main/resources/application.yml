@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: Document-Converter
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+converter:
+  libreoffice-command: /Applications/LibreOffice.app/Contents/MacOS/soffice
